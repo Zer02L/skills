@@ -7,6 +7,8 @@ Instructions for AI coding agents working in `/home/zerg/Projects/skills`.
 - `skills/<skill-name>/SKILL.md` — custom skills authored in this repo (one folder per skill, kebab-case matching `name:` in YAML frontmatter).
 - `skills/<skill-name>/scripts|references|assets|evals/` — optional bundled resources for progressive disclosure and trigger/A-B evals.
 - `templates/skill-template/` — starter template (`SKILL.md`, `hook-triggers.json`, `evals/trigger-tests.json`; kept outside `skills/` so skill scanners skip it).
+- `templates/antigravity-stop-verify/` — drop-in Antigravity `Stop` verification hook (`.agents/hooks.json`, `.agents/scripts/stop-verify.py`, `README.md`) gated on dirty git worktrees and configurable via `.agents/verify-cmds.json`.
+- `templates/project-neon/` — stack-agnostic starter `AGENTS.md` and `orchestrator-task.md` prompt template for new projects.
 - `scripts/check.py` — unified repository quality gate (`py_compile`, `validate.py --strict`, `audit-skill.py --strict`, `test-triggers.py`, `unittest`).
 - `scripts/new-skill.sh` — scaffold a new skill under `skills/<skill-name>/` (`scripts/lib/scaffold.py`; pass `--with-hook` for starter `hook-triggers.json` + `evals/trigger-tests.json`).
 - `scripts/validate.py` — validate frontmatter, naming, structure, optional `hook-triggers.json`, and size rules via `skills/skill-forge/scripts/_spec.py` (pure Python 3 stdlib; PyYAML is optional).

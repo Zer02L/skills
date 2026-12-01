@@ -21,7 +21,12 @@ description: >-
 ## Rules
 
 - Keep instructions concrete, imperative, and focused on non-obvious constraints.
+- Pair every prohibition with the permitted fallback action (e.g., "if X is missing, write `no data` and inspect Y").
 - Keep `SKILL.md` concise (target <= 150 lines / <= 1 500 tokens; hard warning at 500 lines) and move bulky details into `references/`.
+
+## Output format
+
+- Report changed files, the exact verification command + result, and any open risks or unverified items concisely without recapping obvious edits.
 
 ## Resources
 

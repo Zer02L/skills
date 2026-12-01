@@ -25,10 +25,17 @@
 │       ├── references/             # (опционально) Справочники по требованию
 │       └── assets/                 # (опционально) Шаблоны и ассеты
 ├── templates/
-│   └── skill-template/
-│       ├── SKILL.md                # Стартовый шаблон для новых скилов
-│       ├── hook-triggers.json      # Шаблон правил авто-хука (--with-hook)
-│       └── evals/trigger-tests.json
+│   ├── skill-template/
+│   │   ├── SKILL.md                # Стартовый шаблон для новых скилов
+│   │   ├── hook-triggers.json      # Шаблон правил авто-хука (--with-hook)
+│   │   └── evals/trigger-tests.json
+│   ├── antigravity-stop-verify/    # Универсальный Stop-хук проверки сборки/тестов
+│   │   ├── .agents/hooks.json
+│   │   ├── .agents/scripts/stop-verify.py
+│   │   └── README.md
+│   └── project-neon/               # Заготовки для новых проектов под Antigravity/Neon
+│       ├── AGENTS.md
+│       └── orchestrator-task.md
 ├── scripts/
 │   ├── check.py                    # Единый прогон: py_compile, validate, audit, triggers, unittest
 │   ├── new-skill.sh                # Создать заготовку нового скила (обёртка -> lib/scaffold.py)

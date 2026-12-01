@@ -1,0 +1,12 @@
+{
+  "verify-on-stop": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/stop-verify.py",
+        "timeout": 90
+      }
+    ]
+  }
+}

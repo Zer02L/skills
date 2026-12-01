@@ -10,6 +10,7 @@ Run `python3 scripts/ui-lint.py preflight [DIR]` first and honor signals in stri
 2. **Existing tokens & presets:** Read `:root`, `@theme`, `[data-theme]`, and project config JSONs (`presets/*.json`) as data. Map new sections onto existing semantic variables (`--color-surface`, `--color-content`, `--color-accent`, `--radius-card`, etc.) rather than inventing competing names.
 3. **Font delivery policy:** If `preflight` reports `self-hosted`, keep all new typography within the bundled `@font-face` families and never add third-party CDN `<link>` tags without explicit user approval.
 4. **Framework conventions:** Match the repo's templating, reactivity, and styling stack (Go Templ + Tailwind v4, React/Next, Vue, Svelte, Astro, Alpine.js, HTMX) without introducing Node/JS build steps into Zero-Node repos.
+5. **Project-local brand tokens (progressive disclosure):** If a project has fixed brand colors or typography without a `DESIGN.md`, store them in a project-local skill (`.agents/skills/<brand>-tokens/SKILL.md`) instead of root `AGENTS.md`, so non-UI/backend sessions do not pay idle token overhead for design specs.
 
 ## 2. Three redesign depths
 

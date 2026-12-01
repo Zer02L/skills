@@ -44,5 +44,5 @@ Create lean, measurable, cross-agent skills. Keep `SKILL.md` small, push determi
 
 ## 4. Progressive disclosure references
 
-- Read `references/authoring-guide.md` for writing style, CLI/MCP token-optimization levers, and Python+JS `hook-triggers.json` regex rules (including why Cyrillic must never use `\b`).
+- Read `references/authoring-guide.md` for writing style, model/cache hygiene, output contracts, CLI/MCP token-optimization levers, `Stop` verification hooks, and Python+JS `hook-triggers.json` regex rules (including why Cyrillic must never use `\b`).
 - Read `references/eval-playbook.md` when running cross-agent A/B tests, blind comparisons, or HTML benchmark reviews without `claude -p`.
